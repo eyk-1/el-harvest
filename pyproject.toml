@@ -10,5 +10,6 @@ readme = "README.md"
 requires-python = ">=3.10"
 dependencies = ["requests>=2.31"]
 
-[tool.setuptools.packages.find]
-where = ["src"]
+[tool.setuptools]
+packages = ["el_harvest"]
+package-dir = {el_harvest = "src"}

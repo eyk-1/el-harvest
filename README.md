@@ -2,11 +2,11 @@
 
 Reusable pieces for polite, resumable data harvesting: a small HTTP JSON client with rate limiting and retries, plus an incremental SQLite record store. The code is source-neutral and does not contain ScreenShelf's schema, catalog mappings, SQL exports, or harvested data.
 
-This started as infrastructure for collecting movie, television, and anime metadata for [ScreenShelf](https://github.com/Fahad2129/screenshelf). The public repository contains generalized harvesting components; ScreenShelf-specific adapters and publishing tools remain private.
+This reusable harvester was made for collecting movie, television, and anime metadata for [ScreenShelf](https://github.com/Fahad2129/screenshelf). The public repository contains generalized harvesting components; ScreenShelf-specific adapters and publishing tools remain private.
 
 ## Inspiration
 
-The incremental persistence and resume approach was inspired by CodeJynx's article, [“How I extracted 200,000+ movies from the internet and gave it away for free”](https://codejynx.medium.com/how-i-extracted-200-000-movies-from-the-internet-and-gave-it-away-for-free-d27d44c7b590). This repository is an independent implementation. The article describes a different project and data source; its code is not included here.
+The incremental persistence and resume approach was inspired by CodeJynx's article, [How I extracted 200,000+ movies from the internet and gave it away for free](https://codejynx.medium.com/how-i-extracted-200-000-movies-from-the-internet-and-gave-it-away-for-free-d27d44c7b590). This repository is an independent implementation. The article describes a different project and data source; its code is not included here.
 
 ## Install
 
